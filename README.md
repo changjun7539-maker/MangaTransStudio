@@ -13,7 +13,7 @@
 ## 다운로드
 
 오른쪽(또는 위쪽)의 **[Releases](../../releases)**에서 최신 버전의 ZIP을 **모두** 받으세요.
-0.1.5부터 Microsoft Store판과 **같은 프로그램**(NVIDIA GPU용 PyTorch 포함)이라 크기가 커서,
+0.1.5부터 NVIDIA GPU용 PyTorch까지 들어 있는 프로그램이라 크기가 커서,
 GitHub의 파일 한도(2GB) 때문에 `MangaTransStudio-<버전>-win64-part1of3.zip`, `…part2of3.zip`, `…part3of3.zip`처럼 나뉘어 있어요.
 
 ## 설치와 실행
@@ -39,8 +39,8 @@ Windows 11의 **스마트 앱 컨트롤**이 켜진 PC에서는 위의 SmartScre
 - 켜져 있는지 확인: **Windows 보안 → 앱 및 브라우저 컨트롤 → 스마트 앱 컨트롤 설정**
 - 이 설정을 끄면 실행할 수 있지만, **PC 전체의 보안 기능을 끄는 것**이니 스스로 판단해 주세요.
   Windows 버전에 따라 **한 번 끄면 Windows를 다시 설치해야 다시 켤 수 있습니다.**
-- **Microsoft Store판은 스마트 앱 컨트롤이 켜진 PC에서도 실행됩니다** (Microsoft가 서명). 0.1.5부터는 받은 번역 엔진도
-  프로그램 안의 Python으로 실행해서, 스마트 앱 컨트롤이 켜진 채로 ANIS Trans·GeTrans(GPU 포함) 번역이 됩니다.
+- Microsoft가 서명하는 **Microsoft Store판을 준비 중**이에요. 공개되면 스마트 앱 컨트롤이 켜진 PC에서도
+  프로그램과 번역 엔진(GPU 포함)을 쓸 수 있게 될 예정이고, 공개되면 여기에 안내할게요.
 - 이 저장소의 ZIP(GitHub 배포판)은 서명이 없어 스마트 앱 컨트롤이 켜진 PC에서는 실행되지 않습니다.
 
 **권장 환경**: Windows 10/11 64비트, 메모리 8GB 이상. AI 기능(OCR·글자 찾기·복원)은 CPU로 동작하며
@@ -49,17 +49,13 @@ Windows 11의 **스마트 앱 컨트롤**이 켜진 PC에서는 위의 SmartScre
 
 여러 컴퓨터에서 같은 프로젝트를 이어서 작업하려면 **파일 → 클라우드 동기화**에서 구글 드라이브나 OneDrive 폴더를 고르세요. 저장할 때마다 사본을 보내고, 다른 컴퓨터에서 열 때 새 버전을 가져올지 물어봐요(두 곳에서 각각 고치면 덮어쓰지 않고 골라요).
 
-### GitHub 배포판과 Microsoft Store판의 차이
+### Microsoft Store판 (준비 중)
 
-| | GitHub 배포판 (이 저장소의 ZIP) | Microsoft Store판 |
-|---|---|---|
-| 프로그램 | Store판과 같음 (0.1.5부터) | — |
-| 받기 | ZIP 여러 개(합쳐 약 4.3GB)를 같은 곳에 풀기 | Store에서 설치 (약 4.5GB) |
-| ANIS Trans · GeTrans | CPU·GPU 모두 | CPU·GPU 모두 |
-| 스마트 앱 컨트롤이 켜진 PC | 실행되지 않음 (서명 없음) | 실행됨 (Microsoft 서명, 번역 엔진도) |
-| 업데이트 | 새 버전 ZIP을 받아 다시 풀기 | Store가 자동으로 |
+Microsoft Store판은 **준비 중**이에요. 지금은 이 저장소의 GitHub 배포판(ZIP)으로 받아 주세요.
+Store판은 GitHub판과 같은 프로그램이고, 다른 점은 Microsoft 서명(스마트 앱 컨트롤이 켜진 PC에서도 실행)과
+Store의 자동 업데이트예요. 공개되면 이 README와 Releases에 안내할게요.
 
-0.1.4까지의 GitHub판은 크기 때문에 CPU용 PyTorch만 넣었지만, 0.1.5부터는 ZIP을 나눠서 Store판과 같은 프로그램을 올려요.
+0.1.4까지의 GitHub판은 크기 때문에 CPU용 PyTorch만 넣었지만, 0.1.5부터는 ZIP을 나눠서 GPU용까지 들어 있는 같은 프로그램을 올려요.
 
 ## 번역 엔진 설정은 도우미가 안내해요
 
