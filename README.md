@@ -12,7 +12,14 @@
 
 ## 다운로드
 
-오른쪽(또는 위쪽)의 **[Releases](../../releases)**에서 최신 버전의 ZIP을 **모두** 받으세요.
+두 가지 방법이 있고, 들어 있는 프로그램은 같아요.
+
+- **Microsoft Store (권장)**: [Manga Trans Studio — Microsoft Store](https://apps.microsoft.com/detail/9NHPSM0MFN6D)에서 [다운로드]
+  (Microsoft Store 게시자: **외지인**, 무료). Microsoft 서명이 있어 **스마트 앱 컨트롤이 켜진 PC에서도** 프로그램과
+  번역 엔진(GPU 포함)이 실행되고, 새 버전은 Store가 자동으로 업데이트해요. 아래 '설치와 실행'은 건너뛰어도 돼요.
+- **GitHub 배포판(ZIP)**: 아래 안내대로 받아 풀어서 써요(서명 없음).
+
+GitHub판은 오른쪽(또는 위쪽)의 **[Releases](../../releases)**에서 최신 버전의 ZIP을 **모두** 받으세요.
 0.1.5부터 NVIDIA GPU용 PyTorch까지 들어 있는 프로그램이라 크기가 커서,
 GitHub의 파일 한도(2GB) 때문에 `MangaTransStudio-<버전>-win64-part1of3.zip`, `…part2of3.zip`, `…part3of3.zip`처럼 나뉘어 있어요.
 
@@ -39,8 +46,8 @@ Windows 11의 **스마트 앱 컨트롤**이 켜진 PC에서는 위의 SmartScre
 - 켜져 있는지 확인: **Windows 보안 → 앱 및 브라우저 컨트롤 → 스마트 앱 컨트롤 설정**
 - 이 설정을 끄면 실행할 수 있지만, **PC 전체의 보안 기능을 끄는 것**이니 스스로 판단해 주세요.
   Windows 버전에 따라 **한 번 끄면 Windows를 다시 설치해야 다시 켤 수 있습니다.**
-- Microsoft가 서명하는 **Microsoft Store판을 준비 중**이에요. 공개되면 스마트 앱 컨트롤이 켜진 PC에서도
-  프로그램과 번역 엔진(GPU 포함)을 쓸 수 있게 될 예정이고, 공개되면 여기에 안내할게요.
+- **Microsoft Store판을 쓰세요**: [Microsoft Store](https://apps.microsoft.com/detail/9NHPSM0MFN6D)의 Store판은 Microsoft가 서명해서
+  스마트 앱 컨트롤이 켜진 PC에서도 프로그램과 번역 엔진(GPU 포함)이 실행돼요. 설정을 끌 필요가 없어요.
 - 이 저장소의 ZIP(GitHub 배포판)은 서명이 없어 스마트 앱 컨트롤이 켜진 PC에서는 실행되지 않습니다.
 
 **권장 환경**: Windows 10/11 64비트, 메모리 8GB 이상. AI 기능(OCR·글자 찾기·복원)은 CPU로 동작하며
@@ -49,11 +56,11 @@ Windows 11의 **스마트 앱 컨트롤**이 켜진 PC에서는 위의 SmartScre
 
 여러 컴퓨터에서 같은 프로젝트를 이어서 작업하려면 **파일 → 클라우드 동기화**에서 구글 드라이브나 OneDrive 폴더를 고르세요. 저장할 때마다 사본을 보내고, 다른 컴퓨터에서 열 때 새 버전을 가져올지 물어봐요(두 곳에서 각각 고치면 덮어쓰지 않고 골라요).
 
-### Microsoft Store판 (준비 중)
+### Microsoft Store판
 
-Microsoft Store판은 **준비 중**이에요. 지금은 이 저장소의 GitHub 배포판(ZIP)으로 받아 주세요.
+**[Microsoft Store에서 받기](https://apps.microsoft.com/detail/9NHPSM0MFN6D)** (게시자: 외지인, 무료).
 Store판은 GitHub판과 같은 프로그램이고, 다른 점은 Microsoft 서명(스마트 앱 컨트롤이 켜진 PC에서도 실행)과
-Store의 자동 업데이트예요. 공개되면 이 README와 Releases에 안내할게요.
+Store의 자동 업데이트예요. 두 판은 설정이 따로라서, 둘 다 설치했다면 하나만 쓰는 것을 권해요.
 
 0.1.4까지의 GitHub판은 크기 때문에 CPU용 PyTorch만 넣었지만, 0.1.5부터는 ZIP을 나눠서 GPU용까지 들어 있는 같은 프로그램을 올려요.
 
